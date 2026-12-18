@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sufii-dev-tools"
+version = "0.1.0"
+description = "Organize files, find duplicates, check links, and convert/clean CSV-JSON data"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Sufyan" }]
+keywords = ["cli", "file-organizer", "duplicates", "link-checker", "csv", "json"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+sufii-files = "sufii_dev_tools.files:main"
+sufii-links = "sufii_dev_tools.links:main"
+sufii-data = "sufii_dev_tools.data:main"
+
+[project.urls]
+Homepage = "https://github.com/sufii112233sufii/sufii-dev-tools"
+
+[tool.setuptools.packages.find]
+where = ["src"]
